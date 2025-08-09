@@ -1,0 +1,6 @@
+{
+  "/api/voice-chat/route": "app/api/voice-chat/route.js",
+  "/api/get-session/route": "app/api/get-session/route.js",
+  "/(marketing)/page": "app/(marketing)/page.js",
+  "/(dashboard)/dashboard/page": "app/(dashboard)/dashboard/page.js"
+}

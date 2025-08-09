@@ -1,0 +1,38 @@
+{
+  "node": {
+    "7f0cc1e3e02b8200554de46d35380b6d9ce031262f": {
+      "workers": {
+        "app/(marketing)/page": {
+          "moduleId": "(action-browser)/./node_modules/.pnpm/next@15.3.5_@babel+core@7.2_59a685cecc86146db29560d6fd5f016c/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5CDesktop%5C%5CFinalProject%5C%5Csrc%5C%5Capp%5C%5C(auth)%5C%5Cresend-verification.action.ts%22%2C%5B%7B%22id%22%3A%227f0cc1e3e02b8200554de46d35380b6d9ce031262f%22%2C%22exportedName%22%3A%22resendVerificationAction%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/(dashboard)/dashboard/page": {
+          "moduleId": "(action-browser)/./node_modules/.pnpm/next@15.3.5_@babel+core@7.2_59a685cecc86146db29560d6fd5f016c/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5CDesktop%5C%5CFinalProject%5C%5Csrc%5C%5Capp%5C%5C(auth)%5C%5Cresend-verification.action.ts%22%2C%5B%7B%22id%22%3A%227f0cc1e3e02b8200554de46d35380b6d9ce031262f%22%2C%22exportedName%22%3A%22resendVerificationAction%22%7D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5CDesktop%5C%5CFinalProject%5C%5Csrc%5C%5Cactions%5C%5Csign-out.action.ts%22%2C%5B%7B%22id%22%3A%227fcc3185d1c741ff0513f454c795b43c85b538e912%22%2C%22exportedName%22%3A%22signOutAction%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        },
+        "app/_not-found/page": {
+          "moduleId": "(action-browser)/./node_modules/.pnpm/next@15.3.5_@babel+core@7.2_59a685cecc86146db29560d6fd5f016c/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5CDesktop%5C%5CFinalProject%5C%5Csrc%5C%5Capp%5C%5C(auth)%5C%5Cresend-verification.action.ts%22%2C%5B%7B%22id%22%3A%227f0cc1e3e02b8200554de46d35380b6d9ce031262f%22%2C%22exportedName%22%3A%22resendVerificationAction%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(marketing)/page": "action-browser",
+        "app/(dashboard)/dashboard/page": "action-browser",
+        "app/_not-found/page": "action-browser"
+      }
+    },
+    "7fcc3185d1c741ff0513f454c795b43c85b538e912": {
+      "workers": {
+        "app/(dashboard)/dashboard/page": {
+          "moduleId": "(action-browser)/./node_modules/.pnpm/next@15.3.5_@babel+core@7.2_59a685cecc86146db29560d6fd5f016c/node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5CDesktop%5C%5CFinalProject%5C%5Csrc%5C%5Capp%5C%5C(auth)%5C%5Cresend-verification.action.ts%22%2C%5B%7B%22id%22%3A%227f0cc1e3e02b8200554de46d35380b6d9ce031262f%22%2C%22exportedName%22%3A%22resendVerificationAction%22%7D%5D%5D%2C%5B%22C%3A%5C%5CUsers%5C%5CAdmin%5C%5CDesktop%5C%5CFinalProject%5C%5Csrc%5C%5Cactions%5C%5Csign-out.action.ts%22%2C%5B%7B%22id%22%3A%227fcc3185d1c741ff0513f454c795b43c85b538e912%22%2C%22exportedName%22%3A%22signOutAction%22%7D%5D%5D%5D&__client_imported__=true!",
+          "async": false
+        }
+      },
+      "layer": {
+        "app/(dashboard)/dashboard/page": "action-browser"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "gcj+dtU2l+R7n3gaBTbpE2aXplMbfKqRtWW8u5KgjWI="
+}
